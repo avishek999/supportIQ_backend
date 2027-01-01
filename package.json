@@ -4,9 +4,9 @@
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && node dist/index.js",
-    "dev": "node init && tsx watch index.ts",
-    "build": "node init && tsc"
+    "start": "node dist/index.js",
+    "dev": "tsx watch index.ts",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
